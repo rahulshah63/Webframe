@@ -1,5 +1,7 @@
 # Clean BG Studio
 
+## Generate website ready display images
+
 Drag-drop web app that cuts product photos out of their background and composites them onto a clean cream canvas. Outputs centered, web-ready JPEGs under 1 MB.
 
 ## Stack
